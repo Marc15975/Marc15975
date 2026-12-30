@@ -6,6 +6,8 @@ Desarrollo aplicaciones web y sistemas empresariales, y participo en todo el cic
 
 [Portafolio](https://tynith.co/es) · [LinkedIn](https://www.linkedin.com/in/juan-marcos-david-mariscal-garnica-37459031a/) · [GitLab](https://gitlab.com/lpze.juanmarcosdavid.mariscal.ga) · [npm](https://www.npmjs.com/~marc15975) · [Correo](mailto:juan.marcos.mariscal.garnica@gmail.com)
 
+![Visitas al perfil](https://komarev.com/ghpvc/?username=Marc15975&label=Visitas+al+perfil&color=555555&style=flat)
+
 ## Experiencia
 
 **Universidad Franz Tamayo** · Full Stack y DevOps · La Paz · Actualidad
