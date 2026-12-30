@@ -8,23 +8,11 @@ Desarrollo aplicaciones web y sistemas empresariales, y participo en todo el cic
 
 ![Visitas al perfil](https://komarev.com/ghpvc/?username=Marc15975&label=Visitas+al+perfil&color=555555&style=flat)
 
-## Experiencia
+## Sobre mí
 
-**Universidad Franz Tamayo** · Full Stack y DevOps · La Paz · Actualidad
-
-- Mantenimiento y evolución del sistema de horarios y matriculaciones (Laravel, Vue 3, WebSockets).
-- Arquitectura, despliegue en AWS y gestión en producción de un sistema MERN.
-- Diseño de un framework interno con Laravel, Inertia.js, React y Tailwind CSS.
-- App móvil en React Native para la gestión de horarios.
-- Pipelines CI/CD con Jenkins y despliegue en VPS con Linux y Nginx.
-
-**Viamel Tours** · Desarrollador Full Stack freelance · Remoto (Perú) · 2024
-
-- Plataforma turística con Next.js y PostgreSQL: búsqueda con filtros, APIs propias y puesta en producción.
-
-**Todo Libros** · Desarrollador Full Stack · La Paz · 2022 – 2023
-
-- Tienda de libros con Laravel y Vue 3: catálogo, usuarios y autenticación.
+- **Qué hago:** aplicaciones web de extremo a extremo, desde la interfaz hasta el despliegue.
+- **Cómo trabajo:** Clean Architecture, APIs bien definidas y soluciones claras, listas para crecer.
+- **Herramientas de IA:** integro Claude y Codex para analizar código, automatizar tareas y validar cambios.
 
 ## Tecnologías
 
